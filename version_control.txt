@@ -1,0 +1,3 @@
+V1.6 is the demo board version;
+V1.7alpha: the switching frequency can be modified from 50kHz to 175kHz;
+V1.8alpha: the start up voltage is 11V, and Vdc = 4.5*Vin_rms below 85V. 
